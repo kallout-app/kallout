@@ -1,0 +1,17 @@
+name: Draft release
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        required: true
+permissions:
+  contents: write
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    steps:
+      - run: gh release create "v$VERSION" --draft --title "Kallout $VERSION" --notes "Kallout beta for Windows 10 and 11. Not affiliated with Ubisoft."
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          VERSION: ${{ inputs.version }}
