@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kallout: voice coach for Rainbow Six Siege</title>
+<meta name="description" content="Kallout reads your screen, calls the round out loud and shows you what to fix next match. Free beta for Windows.">
+<meta property="og:title" content="Kallout beta for Windows">
+<meta property="og:description" content="A voice coach for Rainbow Six Siege. It reads your screen, calls the round out loud and reviews your match.">
+<meta property="og:image" content="https://kallout-app.github.io/kallout/logo.png">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/saira.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap top">
+  <a class="brand" href="#main"><img src="favicon.svg" alt="" width="32" height="32">Kallout</a>
+  <nav aria-label="Main">
+    <a href="#install">Install</a>
+    <a href="https://discord.gg/HrzGUN26ds">Discord</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="wrap hero">
+    <div class="pitch">
+      <h1>Your coach makes the call.</h1>
+      <p class="lead">Kallout reads your Rainbow Six Siege screen, speaks up during the round and shows you what to fix next match.</p>
+      <!-- DOWNLOAD: replaced by the link once the release is up --><a class="button" href="https://discord.gg/HrzGUN26ds">Download coming soon: join the Discord</a>
+      <p class="meta">Free beta, in French for now. Windows 10 or 11, 64-bit.</p>
+      <p class="phone">You're on a phone. Open this page on your gaming PC to install Kallout.</p>
+      <p class="meta">You need an account to sign in. <a href="https://discord.gg/HrzGUN26ds">Ask for one on Discord</a>.</p>
+    </div>
+
+    <figure class="round">
+      <svg class="mark" viewBox="12 12 83 76" aria-hidden="true">
+        <path d="M14 14H31V86H14ZM58 14H78L49 50 78 86H58L31 53V47Z" fill="#161616"/>
+        <path class="voice" d="M80 30H93L77 50 93 70H80L64 50Z" fill="#d7ff3a"/>
+      </svg>
+      <ol class="calls">
+        <li><time>Prep</time><span>Reinforce both CEO panels facing Skylight.</span></li>
+        <li><time>1:34</time><span>Four versus three.</span></li>
+        <li><time>0:30</time><span>Thirty seconds. Hold.</span></li>
+        <li><time>0:15</time><span>Fifteen seconds. Stop the plant.</span></li>
+      </ol>
+      <figcaption>Example calls for a defense round on Bank, translated. In this beta, the app and the voice are in French.</figcaption>
+    </figure>
+  </section>
+
+  <section class="wrap split">
+    <h2>During the round, short facts. After it, the reasons.</h2>
+    <div class="prose">
+      <p>Live calls cover the player count, the clock, and the walls to reinforce or open on the 15 ranked maps.</p>
+      <p>Press <kbd>F8</kbd> to ask the coach a question with your microphone. The answer plays in your headset, never in game chat.</p>
+      <p>Once the game is closed, Kallout reviews the recording round by round. Each mistake links to the moment in the video, with advice for the operator you played.</p>
+    </div>
+  </section>
+
+  <section class="wrap split" id="install">
+    <h2>Install it in four steps</h2>
+    <ol class="steps">
+      <li><h3>Install Ollama</h3><p>It runs the AI on your PC. <a href="https://ollama.com/download">Get it from ollama.com</a>.</p></li>
+      <li><h3>Run the Kallout installer</h3><p>The beta isn't signed, so Windows may show a blue “Windows protected your PC” screen. If you downloaded the file from this page, choose <b>More info</b>, then <b>Run anyway</b>.</p></li>
+      <li><h3>Sign in</h3><p>Use the username and password you received on <a href="https://discord.gg/HrzGUN26ds">Discord</a>.</p></li>
+      <li><h3>Add the AI models</h3><p>Open <b>Réglages</b> (Settings) and install the models marked as missing. That's another 7.7 GB.</p></li>
+    </ol>
+  </section>
+
+  <section class="wrap split">
+    <h2>Before you download</h2>
+    <dl>
+      <div><dt>Your PC</dt><dd>About 10 GB of free space, plus room for recordings. A recent NVIDIA card is recommended. So far it has only been tested on an RTX 4060 with 16 GB of RAM.</dd></div>
+      <div><dt>Game language</dt><dd>Set Rainbow Six Siege to English. Kallout finds the map by reading room names.</dd></div>
+      <div><dt>Your data</dt><dd>Video, images and voice stay on your PC. Signing in uses the internet.</dd></div>
+      <div><dt>The game</dt><dd>Kallout doesn't read game memory, change game files or press keys for you.</dd></div>
+      <div><dt>Ubisoft's rules</dt><dd>Ubisoft hasn't approved Kallout. Its <a href="https://www.ubisoft.com/legal/documents/termsofuse/en-INTL">terms</a> restrict third-party tools and using game content with AI, so using Kallout is at your own risk.</dd></div>
+      <div><dt>It's a beta</dt><dd>The coach gets things wrong sometimes. Tell us when it does in #beta-testing.</dd></div>
+    </dl>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p>Kallout is not affiliated with Ubisoft. Rainbow Six Siege is a trademark of Ubisoft Entertainment.</p>
+  <a href="https://discord.gg/HrzGUN26ds">Join the Discord</a>
+</footer>
+</body>
+</html>
